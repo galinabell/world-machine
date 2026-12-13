@@ -123,3 +123,4 @@ World Machine licensing is per seat and tied to the machine it activates on. Coo
 World Machine is a product of QuadSpinner. Windows is a trademark of Microsoft Corporation. All product names and trademarks referenced here belong to their respective owners. Recipe steps reflect typical interface layouts and may shift slightly between major versions.
 
 <!-- m:ba630a6693 -->
+
